@@ -1,0 +1,42 @@
+<!-- Find the length of a given string.
+Print each character using a for loop.
+Convert a string into uppercase.
+Reverse a string using a loop.
+Reverse a string using split(), reverse(), and join().
+Check whether a string is a palindrome.
+Count the number of spaces in a string.
+Count the number of words in a sentence.
+Replace all spaces with hyphens.
+Check whether a string contains a specified word using includes(). -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a='sudhakar'
+        console.log(a.length)
+       console.log(a.toUpperCase())
+       console.log(a.trim().split('').reverse().join(''))
+
+       let str = "hello";
+       let reverse = "";
+for (let i = str.length - 1; i >= 0; i--) {
+    reverse = reverse + str[i];
+}
+console.log(reverse);
+
+
+function ispalindrome(s){
+    let s1=s.split('').reverse('').join('')
+    console.log(s==s1)
+}
+ispalindrome('mom')
+
+
+    </script>
+</body>
+</html>

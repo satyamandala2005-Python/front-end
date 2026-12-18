@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // string its is collections of characters that  are enclosed in ''or ""
+        // how to define the string
+        // let str='hello world'
+        let str = 'hello world'
+        str[0] = 'z'//string immutable
+        console.log(str)//hello world
+        console.log(str[0])//h
+        console.log(str[-1])//undefined
+        console.log(str.lenth)
+        console.log(str.charAt(0))
+        console.log(str.charAt(4))//0
+        console.log(str.at(-1))//d
+        console.log(str.at(-3))//r
+        console.log(str.charCodeAt(1))//101
+        console.log(String.fromCharCode(65))//a
+        console.log(str.toUpperCase())//Hello world
+        console.log(str.toLowerCase())//Hello world
+
+        console.log(str.slice(4, 8))//o wo
+        console.log(str.slice(8))//rld
+        console.log(str.slice(-6))// world
+
+        let str2 = '            javascript             '
+        console.log(str2.trim())//javascript 
+        console.log(str2.trim().split(''))//['j', 'a', 'v', 'a', 's', 'c', 'r', 'i', 'p', 't']
+        console.log(str2.trim().split(' '))//['javascript']
+        console.log(str2.trim().split('a'))//['j', 'v', 'script']
+
+        console.log(str2.trim().split('').reverse().join(''))//tpircsavaj
+
+        let name = 'aditya'
+        let city = 'vizag'
+        console.log(name.concat("  ", city))
+        console.log(name.repeat(5))
+        console.log(str2.replace('javascript', 'python'))
+
+        console.log(name.indexOf('a'))
+        console.log(name.indexOf('t'))
+
+        console.log(str2.includes('javascript'))
+
+        function isplindrome(str) {
+            let str2 = str.split('').reverse().join('')
+            console.log(str == str2)
+        }
+        isplindrome('mom')
+        isplindrome('dad')
+
+        let c = 0
+        for (let i in str2.trim()) {
+            console.log(i)
+            if ('aeiou'.includes(i)){
+                c++
+            }
+        }
+        console.log('vowels count',c)
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

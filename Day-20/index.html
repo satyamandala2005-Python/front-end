@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<button onclick="clc('1')">1</button>
+   <button onclick="clc('2')">2</button>
+   <button onclick="clc('3')">3</button>
+   <button onclick="clc('4')">4</button>
+   <button onclick="clc('+')">+</button>
+   <button onclick="clc('-')">-</button>
+   <button onclick="calc('=')">=</button>
+   <button onclick="ac('=')">ac</button>
+  
+
+    <script>
+    
+
+    function greet(n='dear'){
+        console.log(`Hello ${n} user welcome to the page`)
+    }
+    greet('john')
+    greet('raju')
+    greet('jaipaul')
+    greet()
+
+     let box=0;
+    function clc(val){
+        box+=val
+        console.log(box)
+    }
+      function calc(){
+        let final=eval(box)
+        console.log(final)
+      }
+       function ac(){
+        box=0
+        console.log('cleared')
+
+       }
+
+       greet('jessy')//calling
+
+       function greet(n='dear'){
+        console.log(`hello ${n} welcome to page`)
+        return3+2
+        
+        console.log('hello world')
+        console.log('hello world')
+        console.log('hello world')
+        console.log('hello world')
+
+
+       }
+       console.log(greet)//definition
+       console.log(greet ('john'))//defination+return value
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="console.log('hello')">click me</button>
+
+    <script>
+        console.log('hello internal');
+        var a=1
+        let b=2
+        const c=3
+        console.log(a,b,c)
+
+         var str="hello world"
+         str[0] ='z'
+         console.log(str)//hello world
+         console.log(str[0])//h
+
+         var num=1
+         var num1=-10
+         var num2=-10.7
+         console.log(num,num1,num2)
+
+         var ispremium=true
+         var isactive=false
+         console.log(ispremium,isactive)
+           
+
+        var d;
+        console.log(d)
+        console.log(d+1)//n
+         
+        var emp1=null
+        console.log(emp1+1)
+        
+        let arr=['html','css','java']
+        arr[2]='python'
+        console.log(arr)
+
+        let obj={
+            name:'jhon',
+            age:25
+        }
+        console.log(obj)
+        // dot notation
+        console.log(obj.name)
+        // square notation
+        console.log(obj['age'])
+
+        function greet(){
+            console.log('wellcome to the js class')
+        }
+        greet()
+        
+         
+
+
+
+    </script>
+    
+    <script src="demo.js"></script>
+   
+</body>
+</html>

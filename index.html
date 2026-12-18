@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr=["html","ccs","js"]
+        console.log(arr)
+        console.log(arr[0])//html
+        console.log(arr[1])//css
+        console.log(arr[-1])//undefined
+
+        arr[0]="html3"
+        arr[3]="react"
+        arr[4]="python"
+
+        console.log(arr)
+        //methods
+        console.log(arr.length)
+        console.log(arr.at(0))
+        
+        //splice-add,modify,delete
+        //delete
+        arr.splice(-1,1)
+        //modify
+        arr.splice(0,3,'python','java','mysql')
+        //add
+        arr.splice(3,0,'html','css','js')
+        console.log(arr)
+
+
+        arr.push('bootstrap')//it will add item at ending
+        arr.push('tailwindcss')
+        arr.pop()//it will remove item at ending
+        arr.unshift('webtechnologies')//it will add item at begining
+        arr.shift('webtechnologies')//it will remove item at begining
+        console.log(arr)
+
+        console.log(arr.reverse())
+        console.log(arr.join(" "))//it will convert the array into strings 
+        console.log(arr.join("-"))
+
+        console.log(arr.concat(['mysql'],['flask']))
+         console.log(arr)
+
+         //let arr2=[['html','css',['js',['react',['sql']]]]]
+        //console.log(arr2.flat(4))
+       
+       let obj={
+        name:'aditya'
+       }
+       console.log(obj.name)
+
+       //add
+       obj.age='22'
+       obj['city']='vizag'
+
+       //modify
+       obj['city']='hyd'
+
+       //delete
+       delete obj['age']
+       
+       console.log(Object.keys(obj))//add all the keys of an object in a array
+
+       console.log(Object.values(obj))
+
+       console.log(Object.entries(obj))
+       console.log(obj)
+        
+       let obj2={
+         name:'jessy'
+       }
+       Object.seal(obj2)
+       
+       //Object.freeze(obj2)
+       obj2.name="jesssyyyyy"
+       obj2.age=25
+       obj2.age=23
+       delete obj2.name
+       console.log(obj2)
+
+       
+
+    </script>
+</body>
+</html>

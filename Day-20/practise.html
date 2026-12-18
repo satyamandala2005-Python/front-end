@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #details{
+            display :grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+        #details>div{
+            background:rgb(0, 23, 100);
+            color:pink;
+            padding:20px;
+            margin:10px;
+            
+        }
+        button{
+            color:blue;
+            background:chartreuse;
+            padding:5px; 
+            border:5px solid black;
+            
+        }
+    </style>
+</head>
+<body>
+    <button onclick="collectdetails()">view</button>
+    <div id='details'></div>
+    <script>
+        function collectdetails(){
+        id=prompt('enter a id')
+        name=prompt('enter a name')
+         branch=prompt('enter a branch')
+        console.log(id,name,branch)
+          
+        let d=document.getElementById("details")
+        let output=`
+        <div>
+            <h1>${id}</h1>
+            <h1>${name}</h1>
+            <h1>${branch}</h1>
+            </div>
+            `
+            console.log(output);
+            d.innerHTML+=output
+            
+
+        }
+    
+    </script>
+    
+    
+
+</body>
+</html>

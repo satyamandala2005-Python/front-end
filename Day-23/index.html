@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="registerform">
+        <input type="text" id="inp1"> <br>
+        <input type="email" id="inp2">
+        <button type="submit">submit</button>
+    </form>
+    <script>
+        let form=document.getElementById('registerform')
+        form.onsubmit=function (e){
+            e.preventDefault()//it will prevent automatic form resubmission
+
+            //how to access form values
+            console.log(e.target[0].value)
+            console.log(e.target[1].value)
+
+            //2nd way
+            let inp1=document.getElementById('inp1')
+            console.log(inp1.value)
+            let inp2=document.getElementById('inp2')
+            console.log(inp2.value)
+
+            console.log('form submited')
+        }
+
+        /* 
+        regex
+        it is used to add the validation
+
+        1)text match
+        let str='hello'
+        let pattren=/hello/
+
+        2)
+        single occurance smallcase-/[a-z]/
+        */
+       let str='87654228'
+       let pattern=/[0-9]{10}/
+       console.log(str.match(pattern))
+
+       let emailpattern=/[a-z0-9]+@[a-z]+\.[a-z]{3}/
+       let emailtext='john@gmail.com'
+       console.log(emailtext.match(emailpattern))
+
+       let passwordpattern=/(?=.*[A-Z]) (?=.*[a-z]) (?=.*[0-9])(?=.*[@#$^]).{8,12}/
+       let password='admin@123'
+       console.log
+    </script>
+</body>
+</html>
