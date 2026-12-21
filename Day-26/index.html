@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let arr=[1,2,3,4,5]
+        let findarr=arr.find((val,ind,ar)=>val>4)
+        console.log(findarr)
+
+        let students = [
+    { id: 1, name: "Ravi", marks: 85, city: "Hyderabad" },
+    { id: 2, name: "Kiran", marks: 35, city: "Chennai" },
+    { id: 3, name: "Manoj", marks: 75, city: "Bangalore" },
+    { id: 4, name: "Raju", marks: 90, city: "Hyderabad" },
+    { id: 5, name: "Arun", marks: 60, city: "Chennai" }
+];
+
+let products = [
+    { id: 101, name: "Laptop", price: 50000, category: "Electronics",rating:3.1 },
+    { id: 102, name: "Mobile", price: 20000, category: "Electronics",rating:3.51 },
+    { id: 103, name: "Shoes", price: 2000, category: "Fashion",rating:4.1 },
+    { id: 104, name: "Watch", price: 1500, category: "Fashion",rating:5 },
+    { id: 105, name: "Headphones", price: 3000, category: "Electronics",rating:2.1 }
+];
+
+let newstudents=students.map((val,ind,ar)=>{
+    return {...val,finalmarks:val.marks+5,schoolname:'sfs'}
+   
+}) 
+console.log(newstudents)
+
+let newproducts=products.map((val,ind,ar)=>{
+   return {...val,finalprice:val.price-(val.price*0.10)}
+   
+})
+console.log(newproducts)
+
+let toppers=students.filter((val)=>{
+    return val.marks>75
+})
+ console.log(toppers)
+
+ let a=products.filter((val)=>{
+    return val.rating>2.5
+ })
+ console.log(a)
+
+ let b=students.filter((val)=>{
+    return val.id<4
+ })
+ console.log(b)
+
+let totalmarks=students.reduce((acc,val)=>{
+return val.marks+acc
+},0)
+console.log(totalmarks)
+
+
+let avgmarks=totalmarks/students.length
+console.log(avgmarks)
+
+let totalproducts=products.reduce((acc,val)=>{
+return acc+=1
+},0)
+console.log(totalproducts)
+
+
+
+let sortstudents=[...students].sort((a,b)=>{
+    //return a.marks-b.marks
+    return b.marks-a.marks
+
+
+})
+console.log(sortstudents)
+
+let sortbyprice=[...products].sort((a,b)=>{
+    //return b.price-a.price
+    return a.price-b.price
+})
+console.log(sortbyprice)
+
+
+let newstd=students.find((val)=>{
+    return val.marks>80
+})
+console.log(newstd)
+
+
+let hproducts=products.find((val)=>{
+    return val.price>2000
+})
+console.log(hproducts)
+
+
+
+    </script>
+
+</body>
+</html>
